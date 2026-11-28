@@ -10,7 +10,7 @@ airlineSeat='aisle'
 
 const orders=['12','20','28' ,'42']
 
-let currentorder:string |undefined;
+let currentorder:string | undefined;
 
 for(let order of orders){
     if(order==="28"){
